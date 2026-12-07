@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "changelog": "• Добавлен шагомер на главную и в статистику\n• Исправлен вылет в журнале тренировок\n• Добавлена кнопка -250 мл для воды на главной\n• Исправлена фильтрация при замене упражнений",
+  "versionCode": 4,
+  "versionName": "1.2.5",
+  "changelog": "• Проверка работы системы обновления",
   "apkUrl": "https://raw.githubusercontent.com/PaxShade/kursivaya/main/apk/SmartFit-latest.apk"
 }
