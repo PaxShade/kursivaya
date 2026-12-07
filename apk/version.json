@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "changelog": "• Добавлен шагомер на главную и в статистику\n• Исправлен вылет в журнале тренировок\n• Исправлен фильтр замены упражнений",
+  "apkUrl": "https://raw.githubusercontent.com/ТВОЙ_НИК/SmartFitUpdates/main/SmartFit-latest.apk"
+}
