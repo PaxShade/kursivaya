@@ -1,0 +1,21 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+
+# Python / Flask
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Веса нейросетей (GitHub блокирует файлы > 100 МБ)
+*.gguf
+*.bin
+*.safetensors
+models/
