@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.SmartFitnessAssistant" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
